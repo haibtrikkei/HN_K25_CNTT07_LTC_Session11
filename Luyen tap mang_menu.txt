@@ -1,0 +1,10 @@
+Tạo và thực thi theo menu sau:
+
+------- MENU --------
+1. Nhập vào mảng có n phần tử số nguyên
+2. Hiển thị mảng vừa nhập
+3. Hiển thị các phần tử là số nguyên tố
+4. Hiển thị các phần tử là số chẵn, có bao nhiêu phần tử
+5. Sắp xếp mảng giảm dần và hiển thị
+6. Tìm kiếm phần tử x theo thuật toán tìm kiếm nhị phân
+7. Thoát
